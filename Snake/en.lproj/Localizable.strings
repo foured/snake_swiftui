@@ -1,0 +1,12 @@
+"turn_text" = "Player's turn number: %d";
+"restart" = "Restart";
+"game_settings" = "Game settings";
+"num_players" = "Number of players: %d";
+"field_size" = "Field size: %dx%d";
+"cancel" = "Cancel";
+"start" = "Start";
+"roll_dice" = "Roll dice";
+"roll_res" = "Roll: %d. ";
+"ladder_res" = "You found ladder! ";
+"snake_res" = "You touched snake! ";
+"game_end" = "The game ended. Winner: %d! Press 'Restart'.";
